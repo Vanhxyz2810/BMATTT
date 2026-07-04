@@ -13,6 +13,7 @@ dist/
 .vite/
 *.log
 npm-debug.log*
+*.tsbuildinfo
 
 # Editor / OS
 .vscode/
